@@ -291,7 +291,7 @@ for (let hour = openHour; hour < closeHour; hour++) {
 /*_____________________________________
 Редагування;
 статті;
-______________________________________*/
+______________________________________
 const isLoggedIn = true;
 const isBanned = true;
 const isAuthor = false;
@@ -301,11 +301,11 @@ if (isLoggedIn && !isBanned && (isAuthor || isAdmin)) {
   console.log("Можна редагувати");
 } else {
   console.log("Заборонено");
-}
+}*/
 
 /*____________________________
 чай кофе
-______________________________*/
+______________________________
 
 const likesCoffee = "coffee";
 const likesTea = "tea";
@@ -315,4 +315,157 @@ let chosenDrink;
 do {
   chosenDrink = prompt("'What would you like to drink: tea or coffee?");
 } while (chosenDrink !== likesCoffee && chosenDrink !== likesTea);
-console.log(`Your order: ${chosenDrink}. Thank you!`);
+console.log(`Your order: ${chosenDrink}. Thank you!`);*/
+
+//SWITCH//
+
+/*______________________________
+. Маючи змінну plan ('free'/'pro'/'premium'), через switch виведи в консоль ціну: 0 / 199 / 399, інакше 'Невідомий план'
+__________________________________
+let plan = 'pro';
+
+
+switch (plan) {
+  case 'free':
+    console.log(0);
+    break;
+  case 'pro':
+    console.log(199);
+    break;
+  case 'premium':
+    console.log(399);
+    break;
+  default:
+    console.log('Невідомий план');
+}*/
+
+/*_____________________________
+. Маючи число day (1–7), через switch виведи в консоль назву дня тижня.
+_______________________________
+let day = 1;
+
+switch (day) {
+  case 1:
+    console.log("monday");
+    break;
+  case 2:
+    console.log("tuesday");
+    break;
+  case 3:
+    console.log("wednesday");
+    break;
+  case 4:
+    console.log("thursday");
+    break;
+  case 5:
+    console.log("friday");
+    break;
+  case 6:
+    console.log("saturday");
+    break;
+  case 7:
+    console.log("sunday");
+    break;
+  default:
+    console.log("Невірний день тижня");
+}*/
+
+/*________________________________
+3. Маючи змінну color ('red'/'yellow'/'green'), через switch виведи в консоль дію світлофора ('Стій'/'Увага'/'Їдь').
+_________________________________
+
+let color = "green";
+
+switch (color) {
+  case "red":
+    console.log("Стій");
+    break;
+  case "yellow":
+    console.log("Увага");
+    break;
+  case "green":
+    console.log("Їдь");
+    break;
+  default:
+    console.log("Невідомий колір");
+}*/
+
+/*________________________________
+4. Маючи число month (1–12), через switch виведи в консоль відповідну пору року
+__________________________________
+let month = 10;
+
+switch (month) {
+  case 1:
+    console.log("january");
+    break;
+  case 2:
+    console.log("february");
+    break;
+  case 3:
+    console.log("march");
+    break;
+  case 4:
+    console.log("april");
+    break;
+  case 5:
+    console.log("may");
+    break;
+  case 6:
+    console.log("june");
+    break;
+  case 7:
+    console.log("july");
+    break;
+  case 8:
+    console.log("august");
+    break;
+  case 9:
+    console.log("september");
+    break;
+  case 10:
+    console.log("october");
+    break;
+  case 11:
+    console.log("november");
+    break;
+  case 12:
+    console.log("december");
+    break;
+  default:
+    console.log("Невірний місяць");
+}*/
+/*второй вариант 
+
+let month = 10;
+
+switch (month) {
+  case 12:
+  case 1:
+  case 2:
+    console.log("Зима");
+    break;
+  case 3:
+  case 4:
+  case 5:
+    console.log("Весна");
+    break;
+  case 6:
+  case 7:
+  case 8:
+    console.log("Літо");
+    break;
+  case 9:
+  case 10:
+  case 11:
+    console.log("Осінь");
+    break;
+  default:
+    console.log("Невірний місяць");
+}*/
+
+/*______________________________________
+ Поясни, навіщо в switch потрібен break і що станеться, якщо його прибрати.
+
+ ответ Виконання «провалюється» в наступний case, навіть якщо він не відповідає значенню.
+ ________________________________________*/
