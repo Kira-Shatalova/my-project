@@ -62,7 +62,7 @@ switch (size) {
 
 /*______________
 Калькулятор
-________________*/
+________________
 const a = 10;
 const b = 2;
 const operator = "+";
@@ -82,4 +82,4 @@ switch (operator) {
         break;
     default:
         console.log("Невідома дія");
-}
+}*/
