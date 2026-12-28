@@ -520,7 +520,7 @@ console.log(isAdult(65));*/
 
 /*_______________________________
 Напиши функцію getDayPart(hour), яка повертає 'Ніч'/'Ранок'/'День'/'Вечір'. Виклич її для кількох значень і виведи в консоль.
-_________________________________*/
+_________________________________
 
 function getDayPart(hour) {
   result = 'Ніч';
@@ -536,4 +536,4 @@ function getDayPart(hour) {
 }
 console.log(getDayPart(4));
 console.log(getDayPart(8));
-console.log(getDayPart(16));
+console.log(getDayPart(16));*/
